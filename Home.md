@@ -6,3 +6,4 @@ This home page includes 2 categories, one for how the game works internally desc
 # Internal Script/System Documentation
 
 # Creating content via existing tools
+[Creating a Map Template](https://github.com/ThatJamGuy/SCP-CB-Revival/wiki/Creating-a-Map-Template)
