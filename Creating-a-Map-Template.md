@@ -1,4 +1,3 @@
-# Creating a map template
 This page will explain how you can use the Template Creator tool found in the `SCP:CBR` tab at the top of the screen, labeled as `Map Editor`, to create your own layouts.
 
 <img width="225" height="89" alt="image" src="https://github.com/user-attachments/assets/93fa34e3-61f8-4b00-9ca1-b15104530cff" />
